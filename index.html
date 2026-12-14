@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101e21">
+<meta name="description" content="Выбери одну из 24 рун и получи новогоднее предсказание и песню на 2027 год.">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<title>На всякий случай · Новогодний оракул 2027</title>
+<style>/* style.css */
+:root{color-scheme:dark;--bg:#101e21;--gold:#d8bf8c;--pale:#f1e7d0;--muted:#aab8b5;--border:#5d6457;--panel:#17292b;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55;background:var(--bg);color:var(--pale)}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 2%,#284145 0,transparent 45%),radial-gradient(ellipse at 0 100%,#1d3435 0,transparent 45%),#101e21}body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(1px 1px at 15px 20px,#e6d9ba 90%,transparent),radial-gradient(1px 1px at 104px 76px,#d2e3dd 80%,transparent),radial-gradient(1.5px 1.5px at 198px 155px,#bfbea8 70%,transparent);background-size:230px 191px,277px 263px,389px 311px;z-index:0}.shell{position:relative;max-width:880px;margin:auto;padding:26px 30px 32px}.topline{display:flex;align-items:center;gap:8px;font-size:10px;font-weight:650;letter-spacing:.22em;color:var(--gold);border-bottom:1px solid #d8bf8c30;padding-bottom:15px}.brand-mark{font-size:20px;line-height:1}.year{margin-left:auto;font-variant-numeric:tabular-nums;letter-spacing:.25em}.intro{text-align:center;padding:35px 0 27px}.eyebrow,.overline{font-size:10px;font-weight:700;letter-spacing:.2em;color:var(--gold)}.eyebrow{display:flex;align-items:center;justify-content:center;gap:12px}.eyebrow span{width:24px;height:1px;background:var(--gold);opacity:.5}.intro h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(54px,9vw,94px);line-height:1.05;letter-spacing:-.05em;margin:8px 0 16px}.intro h1 span{display:block;color:var(--gold);font-size:clamp(25px,4.4vw,41px);letter-spacing:-.03em;font-style:italic;line-height:1.2}.intro p{max-width:460px;margin:0 auto;color:var(--muted);font-size:14px}.deck-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:0 0 13px}.deck-head p{margin:3px 0 0;font-size:13px;color:var(--muted)}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid #fff4bc;outline-offset:4px}button:disabled{cursor:default}.quiet-button{background:transparent;color:var(--gold);border:1px solid #d8bf8c55;border-radius:4px;padding:8px 12px;font-size:12px;white-space:nowrap}.quiet-button:hover,.secondary:hover{background:#d8bf8c12}.deck{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}.tile{position:relative;min-width:0;aspect-ratio: .79;border:0;border-radius:6px;padding:0;background:transparent;perspective:700px;transition:opacity .35s,transform .25s}.tile:not(:disabled):hover{transform:translateY(-4px)}.tile-inner{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .65s cubic-bezier(.2,.7,.25,1)}.tile-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:6px;border:1px solid #b9a57870;overflow:hidden}.tile-back{background:linear-gradient(145deg,#2c4547,#172a2c 60%,#132729);box-shadow:0 5px 12px #0003}.tile-back::before,.tile-front::before{content:"";position:absolute;inset:5px;border:1px solid #d8bf8c43;border-radius:3px;pointer-events:none}.tile-back svg{position:absolute;inset:9%;width:82%;height:82%;color:#d8bf8c;opacity:.83}.tile-index{position:absolute;bottom:7px;left:0;right:0;font:10px Georgia,serif;color:#b5a682;letter-spacing:.15em}.tile-front{transform:rotateY(180deg);background:linear-gradient(145deg,#40514a,#233735);color:#f2deb0;display:grid;place-items:center}.tile-front svg{width:72%;height:72%}.tile.is-chosen .tile-inner{transform:rotateY(180deg)}.tile.is-chosen{box-shadow:0 0 24px #e6ce864a;transform:translateY(-2px)}.deck.drawn .tile:not(.is-chosen){opacity:.42}.deck-bottom{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-top:12px;min-height:25px;font-size:11px;color:var(--muted)}.text-button{background:none;border:0;padding:5px 0;color:var(--gold);font-size:12px;text-decoration:underline;text-underline-offset:4px}.footer-star{font-size:25px;color:var(--gold)}footer{text-align:center;margin-top:25px}footer p{font-family:Georgia,serif;font-style:italic;font-size:18px;margin:0 0 5px}footer small{color:var(--muted);font-size:10px;display:block;line-height:1.6}dialog{border:1px solid #d8bf8c91;border-radius:10px;background:#1a2e30;color:var(--pale);padding:0;width:min(460px,calc(100% - 24px));max-height:calc(100% - 24px);overflow:auto;box-shadow:0 20px 70px #0009}dialog::backdrop{background:#070e11b8;backdrop-filter:blur(4px)}.result-card{position:relative;text-align:center;padding:29px 28px 22px;background:radial-gradient(ellipse at 50% 0,#344d48,transparent 52%),#1a2e30}.close{position:absolute;top:7px;right:13px;color:var(--gold);border:0;background:none;font-size:30px;line-height:1;padding:8px}.rune-medallion{margin:7px auto 0;color:var(--gold);width:112px;height:112px}.rune-medallion svg{width:100%;height:100%;filter:drop-shadow(0 0 10px #d8bf8c33)}h2{font:400 44px/1.05 Georgia,serif;margin:1px 0 7px;letter-spacing:-.03em}.meaning{color:var(--gold);font-size:12px;letter-spacing:.15em;text-transform:uppercase}.prediction{font:18px/1.55 Georgia,"Times New Roman",serif;margin:19px 0 22px}.music{border-top:1px solid #d8bf8c43;border-bottom:1px solid #d8bf8c43;padding:15px 0;display:flex;gap:13px;align-items:center;text-align:left}.music-icon{color:var(--gold);width:42px;height:42px;border:1px solid #d8bf8c66;border-radius:50%;display:grid;place-items:center;font-size:23px;flex-shrink:0}.music .overline{font-size:9px}.song{font-weight:600;font-size:16px;margin-top:3px}.artist{font-size:12px;color:var(--muted)}.music a{color:var(--gold);font-size:12px;display:inline-block;margin-top:4px;text-underline-offset:3px}.actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:19px}.primary,.secondary{padding:10px 8px;border:1px solid var(--gold);border-radius:4px;font-size:13px;font-weight:650}.primary{background:var(--gold);color:#142426}.primary:hover{background:#f1dcb0}.secondary{background:transparent;color:var(--gold)}.feedback{font-size:11px;min-height:17px;margin:6px 0 3px;color:var(--muted)}.att{font-size:10px;letter-spacing:.07em;color:var(--muted);margin:0 0 5px}.result-card .text-button{font-size:11px}[hidden]{display:none!important}@media(max-width:600px){.shell{padding:18px 17px 25px}.intro{padding:28px 0 24px}.deck{grid-template-columns:repeat(6,minmax(0,1fr));gap:7px}.tile{aspect-ratio:.72}.tile-back::before,.tile-front::before{inset:3px}.tile-index{font-size:8px;bottom:5px}.deck-bottom{font-size:10px}.quiet-button{padding:7px 8px;font-size:11px}.result-card{padding:24px 22px 18px}.rune-medallion{width:94px;height:94px}h2{font-size:39px}.prediction{font-size:17px;margin:15px 0 17px}}@media(max-width:350px){.deck{grid-template-columns:repeat(4,minmax(0,1fr))}.deck-head p{font-size:11px}.actions{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}} 
+
+.intro h1{font-size:clamp(38px,7.1vw,72px);letter-spacing:-.04em;margin:12px 0 14px}.intro-subtitle{font:italic clamp(15px,2.5vw,24px)/1.4 Georgia,serif;color:var(--gold);margin-bottom:18px}.intro p{margin:8px auto;max-width:530px}.epigraph{display:inline-block;color:var(--gold);font-size:12px;margin:6px 0 16px;text-underline-offset:4px}.music>div:last-child{min-width:0;overflow-wrap:anywhere}@media(max-width:600px){.intro{padding:20px 0}.intro p{font-size:13px}.intro-subtitle{margin-bottom:12px}}
+
+.music>a.music-icon{display:grid;place-items:center;font-size:23px;text-decoration:none;margin-top:0;transition:background .2s,border-color .2s}.music>a.music-icon:hover{background:#d8bf8c18;border-color:var(--gold)}.music>a.music-icon:active{background:#d8bf8c30}
+
+/* Installation panel: same visual language as the existing deck. */
+.install-panel{margin-top:23px;padding:14px 15px;border:1px solid #d8bf8c38;border-radius:6px;background:#17292b95}.install-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.install-heading p{font-size:12px;color:var(--muted);margin:3px 0 0}.install-panel #install-help{border-top:1px solid #d8bf8c33;margin-top:12px;padding-top:9px}.install-panel #install-instructions{font-size:13px;color:var(--pale);margin:0}.install-panel #offline-status{color:var(--muted);font-size:11px;margin:8px 0 0}.install-panel #offline-status:empty{display:none}.install-panel.is-installed .install-heading{display:none}.install-panel.is-installed{padding:8px 12px;text-align:center}.install-panel.is-installed #offline-status{margin:0}.install-panel .quiet-button{min-height:40px}@media(max-width:350px){.install-heading{align-items:flex-start;flex-direction:column}}
+
+/* Keep links compact and avoid additional divider lines. */
+.music-catalog{display:block;color:var(--gold);font-size:13px;margin:0 auto 12px;text-underline-offset:4px}.topline{border-bottom:0}.music{border-bottom:0}
+
+</style>
+</head>
+<body>
+<main class="shell">
+  <header class="topline"><span class="brand-mark" aria-hidden="true">✳</span> <span>НОВОГОДНИЙ ОРАКУЛ</span><span class="year">2027</span></header>
+  <section class="intro" aria-labelledby="page-title">
+    <h1 id="page-title">На всякий случай</h1>
+    <div class="intro-subtitle">24 руны · 24 предсказания · 24 песни</div>
+    <p>Мы не знаем, каким будет наступающий год. Но на всякий случай приготовили 24 руны, 24 добрых предсказания и 24 песни.</p>
+    <p>Выбери карточку. Прочитай предсказание. Послушай музыку.</p>
+    <p>Не обязательно верить в судьбу, чтобы оставить в своей жизни немного места для чудес.</p>
+  </section>
+  <section class="deck-section" aria-labelledby="deck-title">
+    <div class="deck-head"><div><div class="overline" id="deck-title">ТВОЙ ВЫБОР</div><p id="deck-hint">Выбери карту, к которой тянет.</p></div><button id="shuffle" class="quiet-button" type="button">↻ <span>Перемешать</span></button></div>
+    <div id="deck" class="deck" aria-describedby="deck-hint"></div>
+    <div class="deck-bottom"><span id="status" role="status">24 закрытые карты</span><button class="text-button" id="reopen" hidden type="button">Открыть мою руну ↗</button></div>
+  </section>
+  <section class="install-panel" id="install-panel" hidden aria-label="Установка приложения">
+    <div class="install-heading"><div><div class="overline">ОРАКУЛ С СОБОЙ</div><p>Добавь игру на экран телефона.</p></div><button class="quiet-button" id="install-app" type="button" aria-expanded="false" aria-controls="install-help">＋ Установить</button></div>
+    <div id="install-help" hidden><p id="install-instructions"></p></div>
+    <p id="offline-status" role="status"></p>
+  </section>
+  <footer><span class="footer-star">✧</span><p>Вдруг сбудется</p><a class="epigraph" id="epigraph" href="./music/20.html" target="_blank" rel="noopener noreferrer">♫ Зимовье зверей — «Пока они здесь» ↗</a><a class="music-catalog" href="./music/index.html">Все 24 песни</a><small>Праздничная игра по мотивам Старшего футарка.<br>Не буквальное предсказание будущего.</small></footer>
+</main>
+<dialog id="result" aria-labelledby="rune-title">
+ <article class="result-card">
+   <button id="close" type="button" class="close" aria-label="Закрыть предсказание">×</button>
+   <div class="overline gold">ТВОЯ РУНА · 2027</div>
+   <div class="rune-medallion"><svg id="rune-art" viewBox="0 0 120 120" role="img" aria-label="Символ руны"><circle cx="60" cy="60" r="53" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-dasharray="1 4"/><circle cx="60" cy="60" r="45" fill="none" stroke="currentColor" stroke-opacity=".13"/><path id="rune-path" transform="translate(17 11)" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="square" stroke-linejoin="miter"/></svg></div>
+   <h2 id="rune-title"></h2>
+   <div id="rune-meaning" class="meaning"></div>
+   <p id="prediction" class="prediction"></p>
+   <div class="music"><a class="music-icon" id="listen-icon" target="_blank" rel="noopener noreferrer" aria-label="Открыть музыкальную страницу" title="Открыть музыкальную страницу"><span aria-hidden="true">♫</span></a><div><div class="overline">САУНДТРЕК ТВОЕГО ГОДА</div><div id="song" class="song"></div><div id="artist" class="artist"></div><a id="listen" target="_blank" rel="noopener noreferrer">Послушать песню ↗</a></div></div>
+   <div class="actions"><button id="share" class="primary" type="button">Поделиться</button><button id="save" class="secondary" type="button">Сохранить PNG</button></div>
+   <p id="feedback" class="feedback" role="status"></p>
+   <div id="att" class="att"></div>
+   <button id="again" class="text-button" type="button">Вытянуть руну заново</button>
+ </article>
+</dialog>
+<noscript>Для игры необходимо включить JavaScript.</noscript>
+<script>/* runes.js */
+/* Each record: ID, rune, title, keyword, prediction, artist, song, vector paths. */
+const RUNES = Object.freeze([
+ ["fehu", "ᚠ", "Феху", "Достаток", "В новом году ты сможешь позволить себе немного больше, чем обычно. Не всё должно быть практичным и необходимым. Иногда можно приобрести что-нибудь просто потому, что оно тебе нравится.", "Браво", "Стильный оранжевый галстук", "M29 79V18 M29 38L59 18 M29 55L59 35"],
+ ["uruz", "ᚢ", "Уруз", "Сила", "Ты обнаружишь в себе гораздо больше сил, чем предполагал. И самое удивительное — их хватит не только на собственные свершения, но и на то, чтобы поддержать кого-то рядом.", "Татьяна Рузавина и Сергей Таюшев", "Дорогою добра", "M24 79V19L59 41V79"],
+ ["thurisaz", "ᚦ", "Турисаз", "Границы", "В этом году станет гораздо проще говорить «нет». Освободившееся пространство удивительным образом заполнится тем, чему действительно захочется сказать «да».", "Дайте танк (!)", "Я", "M27 79V17 M27 32L59 48L27 64"],
+ ["ansuz", "ᚨ", "Ансуз", "Слово", "Тебя ждёт разговор, который заставит взглянуть на привычные вещи иначе. Не исключено, что важнейшие слова года произнесёт случайный попутчик.", "Машина времени", "Разговор в поезде", "M25 79V17 M25 26L57 46 M25 44L57 64"],
+ ["raidho", "ᚱ", "Райдо", "Дорога", "Одна из дорог приведёт тебя туда, куда ты давно хотел попасть, а другая — туда, о чём даже не мечтал.", "Браво", "Дорога в облака", "M27 80V18L57 36L43 49L60 80"],
+ ["kenaz", "ᚲ", "Кеназ", "Творчество", "В тебе проснётся желание что-то создавать. То, что начнётся как маленькое увлечение, может стать настоящим открытием — и не только для тебя.", "Сироткин", "Эту песню сделал ты", "M55 32L31 48L55 64"],
+ ["gebo", "ᚷ", "Гебо", "Дар", "Окружающие наконец заметят, сколько прекрасного ты привносишь в их жизнь. Не скромничай: принимай благодарность, комплименты и ответные подарки!", "Григорий Сиятвинда", "Спасибо", "M20 22L65 76 M65 22L20 76"],
+ ["wunjo", "ᚹ", "Вуньо", "Радость", "Год подарит тебе множество маленьких радостей. Некоторые из них напомнят о детстве, когда для счастья было достаточно первого снега, хорошего сна или солнечного утра.", "Из фильма «Мэри Поппинс, до свидания!»", "Цветные сны", "M26 80V18L60 38L26 53"],
+ ["hagalaz", "ᚺ", "Хагалаз", "Импровизация", "Что-то обязательно пойдёт не по плану. К счастью, у тебя обнаружится талант к импровизации. Возможно, именно незапланированное станет лучшей частью года.", "Из фильма «Мы из джаза»", "Старый рояль", "M23 18V79 M62 18V79 M23 29L62 62"],
+ ["nauthiz", "ᚾ", "Наутиз", "Потребность", "Тебе станет тесно в привычном мире. Не спеши избавляться от этого ощущения: возможно, именно так начинается твоё самое интересное приключение.", "Владимир Высоцкий", "Песня Алисы", "M43 17V80 M17 35L69 63"],
+ ["isa", "ᛁ", "Иса", "Остановка", "В новом году тебе предстоит подружиться со временем. Не торопить его, не убивать и не пытаться повернуть вспять. Оказывается, с ним можно прекрасно ладить.", "Владимир Высоцкий", "Песня об обиженном Времени", "M43 17V80"],
+ ["jera", "ᛃ", "Йера", "Урожай", "Некоторые твои планы уже начали осуществляться, просто пока это не очень заметно. Не выкапывай семена, чтобы проверить, проросли ли они. Всему своё время.", "Владимир Высоцкий", "Песня о планах", "M37 18L15 37L37 56 M48 41L70 60L48 79"],
+ ["eihwaz", "ᛇ", "Эйваз", "Преображение", "Ты откроешь в себе то, что долгое время оставалось скрытым. Возможно, самое важное преображение будет заключаться не в том, чтобы стать кем-то другим, а в том, чтобы снова стать собой.", "Зина Куприянович", "Кто ты", "M62 32L43 17V79L24 65"],
+ ["perthro", "ᛈ", "Перт", "Тайна", "Вселенная приготовила для тебя сюрприз. Содержание пока засекречено. Будь внимательнее к странным совпадениям и неожиданным приглашениям.", "СБПЧ", "Чудеса", "M23 18V79 M23 18L43 36L60 18 M23 79L43 60L60 79"],
+ ["algiz", "ᛉ", "Альгиз", "Защита", "Рядом окажутся люди, с которыми можно будет снять доспехи. А ещё ты научишься заботиться о себе, не дожидаясь особого повода.", "Мельница", "Береги себя", "M43 79V18 M20 24L43 48L66 24"],
+ ["sowilo", "ᛊ", "Соулу", "Солнце", "Наступает время выйти из тени. В новом году у тебя будет повод гордиться собой, и на этот раз не нужно будет делать вид, что ничего особенного не произошло.", "Сироткин", "Выше домов", "M58 18L29 37L53 49L29 62L58 79"],
+ ["tiwaz", "ᛏ", "Тейваз", "Верность себе", "В этом году одна из твоих детских мечтаний напомнит о себе. Не отмахивайся от неё только потому, что давно пора быть серьёзным человеком. Возможно, она гораздо мудрее твоих взрослых планов.", "Зимовье зверей", "Сага о своём", "M43 80V18 M17 44L43 18L69 44"],
+ ["berkano", "ᛒ", "Беркана", "Возрождение", "Что-то прекрасное вырастет там, где ты уже не рассчитывал ничего увидеть. Жизнь обладает удивительной способностью находить себе дорогу.", "Бонд с кнопкой и Mirèle", "Цветы", "M25 80V18L59 34L25 49L59 65L25 80"],
+ ["ehwaz", "ᛖ", "Эваз", "Партнёрство", "Рядом окажется человек, с которым не придётся ни догонять, ни ждать. Вы найдёте общий ритм, и многое из того, что прежде было только твоим, станет общим.", "Звери", "Всё, что тебя касается", "M20 79V18L43 36L66 18V79"],
+ ["mannaz", "ᛗ", "Манназ", "Человечность", "В новом году тебе предстоит убедиться, что чудеса не обязательно приходят извне. Иногда их устраивают самые обыкновенные люди. И одним из таких людей окажешься ты.", "Зимовье зверей", "Пока они здесь", "M20 79V18L66 57 M66 79V18L20 57"],
+ ["laguz", "ᛚ", "Лагуз", "Течение", "Не пытайся просчитать каждый поворот предстоящего года. Доверься собственному ритму. Даже небольшое движение способно стать большой волной.", "Сироткин", "Станем волнами", "M26 79V18L60 42"],
+ ["ingwaz", "ᛜ", "Ингуз", "Потенциал", "Не спеши расставаться с фантазиями, которые кажутся несбыточными. Возможно, в одной из них уже спрятано начало чего-то настоящего.", "Владимир Высоцкий", "Песня Додо", "M43 22L66 48L43 74L20 48Z"],
+ ["dagaz", "ᛞ", "Дагаз", "Рассвет", "Однажды ты проснёшься и почувствуешь, что началась совершенно новая глава. И для этого не обязательно будет менять город, работу или причёску. Просто повеет другим ветром.", "Из фильма «Мэри Поппинс, до свидания!»", "Ветер перемен", "M20 18V79L66 18V79Z"],
+ ["othala", "ᛟ", "Отал", "Дом", "В новом году будет больше долгих разговоров на кухне, дорогих сердцу голосов и моментов, которые захочется запомнить. Из таких мелочей и складывается ощущение дома.", "Бонд с кнопкой", "Кухни", "M20 79L66 33L43 12L20 33L66 79"]
+].map(([id,symbol,name,meaning,prediction,artist,song,path],i)=>Object.freeze({id,symbol,name,meaning,prediction,artist,song,path,att:Math.floor(i/8)})));
+const ATTS = Object.freeze(['I атт · Возможности, желания и радость жизни','II атт · Перемены, время и искусство жить','III атт · Верность себе, близость и новые начала']);
+
+
+/* engine.js */
+/* Pure deck logic; no storage or external services. */
+function shuffleRunes(items, random = Math.random) {
+  const deck = [...items];
+  for (let i = deck.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(random() * (i + 1));
+    [deck[i], deck[j]] = [deck[j], deck[i]];
+  }
+  return deck;
+}
+function musicPage(rune) {
+  const index = RUNES.findIndex((entry) => entry.id === rune.id);
+  if (index < 0) throw new Error('Unknown rune');
+  return `./music/${String(index + 1).padStart(2, '0')}.html`;
+}
+function resultText(rune) {
+  return `Моя руна на 2027 год — ${rune.symbol} ${rune.name} · ${rune.meaning}\n\n${rune.prediction}\n\nСаундтрек: ${rune.artist} — «${rune.song}».\n\nНа всякий случай · Новогодний оракул 2027`;
+}
+
+
+/* ui.js */
+(() => {
+  'use strict';
+  const $ = (id) => document.getElementById(id);
+  const deckElement = $('deck');
+  const dialog = $('result');
+  const ns = 'http://www.w3.org/2000/svg';
+  let deck = [];
+  let chosen = null;
+  let chosenButton = null;
+  let revealTimer = null;
+  let busy = false;
+  const backDesign = '<svg viewBox="0 0 80 105" aria-hidden="true"><path d="M40 11L67 52L40 93L13 52Z M40 24L57 52L40 80L23 52Z" fill="none" stroke="currentColor" stroke-opacity=".6" stroke-width=".8"/><circle cx="40" cy="52" r="22" fill="none" stroke="currentColor" stroke-dasharray="1 4"/><path d="M40 35V69M23 52H57M30 42L50 62M50 42L30 62" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M40 9V17M36 13H44M40 88V96M36 92H44" stroke="currentColor" stroke-width=".8"/><circle cx="40" cy="52" r="3" fill="currentColor"/></svg>';
+  function runeSvg(rune) {
+    const svg = document.createElementNS(ns,'svg');
+    svg.setAttribute('viewBox','0 0 86 98');
+    svg.setAttribute('aria-hidden','true');
+    const path = document.createElementNS(ns,'path');
+    for (const [k,v] of Object.entries({d:rune.path,fill:'none',stroke:'currentColor','stroke-width':'4','stroke-linecap':'square','stroke-linejoin':'miter'})) path.setAttribute(k,v);
+    svg.append(path); return svg;
+  }
+  function reset() {
+    clearTimeout(revealTimer); busy = false; chosen = null; chosenButton = null;
+    if (dialog.open) dialog.close();
+    deck = shuffleRunes(RUNES); deckElement.replaceChildren(); deckElement.classList.remove('drawn');
+    $('shuffle').disabled = false; $('shuffle').querySelector('span').textContent = 'Перемешать';
+    $('reopen').hidden = true; $('deck-hint').textContent = 'Выбери карту, к которой тянет.';
+    $('status').textContent = '24 закрытые карты';
+    for (let i = 0; i < deck.length; i += 1) {
+      const button = document.createElement('button'); button.type = 'button'; button.className = 'tile';
+      button.setAttribute('aria-label',`Вытянуть карту ${i+1}`);
+      const inner = document.createElement('span'); inner.className = 'tile-inner';
+      const back = document.createElement('span'); back.className = 'tile-face tile-back'; back.innerHTML = backDesign;
+      const index = document.createElement('span'); index.className = 'tile-index'; index.textContent = String(i+1).padStart(2,'0'); back.append(index);
+      const front = document.createElement('span'); front.className = 'tile-face tile-front'; front.append(runeSvg(deck[i]));
+      inner.append(back,front); button.append(inner); button.addEventListener('click',()=>draw(i,button)); deckElement.append(button);
+    }
+  }
+  function draw(index,button) {
+    if (busy) return;
+    if (chosen) { if (button === chosenButton) showResult(); return; }
+    busy = true; chosen = deck[index]; chosenButton = button;
+    deckElement.classList.add('drawn'); button.classList.add('is-chosen');
+    for (const item of deckElement.children) item.disabled = item !== button;
+    button.setAttribute('aria-label',`Открыть предсказание: ${chosen.name}`);
+    $('shuffle').disabled = true;
+    $('status').textContent = 'Твоя руна найдена';
+    $('deck-hint').textContent = 'Кажется, у нового года есть для тебя послание.';
+    const delay = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 650;
+    revealTimer = setTimeout(()=>{
+      busy = false; $('shuffle').disabled = false; $('shuffle').querySelector('span').textContent = 'Новая игра';
+      $('reopen').hidden = false; showResult();
+    },delay);
+  }
+  function showResult() {
+    if (!chosen || dialog.open) return;
+    $('rune-title').textContent = chosen.name;
+    $('rune-meaning').textContent = chosen.meaning;
+    $('rune-path').setAttribute('d',chosen.path);
+    $('rune-art').setAttribute('aria-label',`${chosen.symbol} — ${chosen.name}`);
+    $('prediction').textContent = chosen.prediction;
+    $('song').textContent = `«${chosen.song}»`; $('artist').textContent = chosen.artist;
+    $('listen').href = musicPage(chosen); $('listen-icon').href = $('listen').href; $('att').textContent = ATTS[chosen.att]; $('feedback').textContent = '';
+    dialog.showModal();
+  }
+  async function shareResult() {
+    if (!chosen) return;
+    const text = resultText(chosen);
+    const payload = {title:'Моя руна на 2027 год',text};
+    if (location.protocol === 'https:' || location.protocol === 'http:') payload.url = `${location.origin}${location.pathname}`;
+    try {
+      if (navigator.share) { await navigator.share(payload); return; }
+      if (navigator.clipboard && window.isSecureContext) { await navigator.clipboard.writeText(text + (payload.url ? `\n${payload.url}` : '')); $('feedback').textContent = 'Предсказание скопировано.'; return; }
+    } catch (error) { if (error.name === 'AbortError') return; }
+    const area = document.createElement('textarea'); area.value = text + (payload.url ? `\n${payload.url}` : ''); area.setAttribute('readonly',''); area.style.cssText = 'position:fixed;left:8px;top:8px;opacity:.01;width:1px;height:1px;'; dialog.append(area); area.select();
+    let copied = false; try { copied = document.execCommand('copy'); } catch { /* clipboard restricted */ }
+    area.remove(); $('feedback').textContent = copied ? 'Предсказание скопировано.' : 'Копирование недоступно. Сохрани картинку или сделай скриншот.';
+  }
+  function wrapLines(ctx,text,maxWidth) {
+    const lines = []; let line = '';
+    for (const word of text.split(/\s+/)) {
+      const next = line ? `${line} ${word}` : word;
+      if (line && ctx.measureText(next).width > maxWidth) { lines.push(line); line = word; } else line = next;
+    }
+    if (line) lines.push(line); return lines;
+  }
+  function saveCard() {
+    if (!chosen) return;
+    const rune = chosen; const canvas = document.createElement('canvas'); canvas.width=900; canvas.height=1200;
+    const ctx = canvas.getContext('2d'); if (!ctx) { $('feedback').textContent='Не удалось создать картинку.'; return; }
+    const grad=ctx.createRadialGradient(450,130,20,450,400,850);grad.addColorStop(0,'#3b5552');grad.addColorStop(1,'#101e21');ctx.fillStyle=grad;ctx.fillRect(0,0,900,1200);
+    ctx.strokeStyle='#bba574';ctx.lineWidth=2;ctx.strokeRect(25,25,850,1150);ctx.strokeStyle='#766d53';ctx.lineWidth=1;ctx.strokeRect(39,39,822,1122);
+    for(let i=0;i<110;i+=1){const x=54+(i*137.31)%792,y=54+(i*197.67)%1092;ctx.fillStyle=i%3===0?'#d8bf8c55':'#e0e5d622';ctx.fillRect(x,y,2,2);}
+    ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillStyle='#d8bf8c';ctx.font='600 22px sans-serif';ctx.fillText('ТВОЯ РУНА · 2027',450,102);
+    ctx.strokeStyle='#d8bf8c88';ctx.lineWidth=1.5;ctx.beginPath();ctx.arc(450,280,130,0,2*Math.PI);ctx.stroke();ctx.setLineDash([2,8]);ctx.beginPath();ctx.arc(450,280,144,0,2*Math.PI);ctx.stroke();ctx.setLineDash([]);
+    ctx.save();ctx.translate(450-43*2.7,280-48*2.7);ctx.scale(2.7,2.7);ctx.lineWidth=3.6;ctx.strokeStyle='#d8bf8c';ctx.lineCap='square';ctx.stroke(new Path2D(rune.path));ctx.restore();
+    ctx.fillStyle='#f1e7d0';ctx.font='70px Georgia, serif';ctx.fillText(rune.name,450,467);
+    ctx.fillStyle='#d8bf8c';ctx.font='600 24px sans-serif';ctx.fillText(rune.meaning.toUpperCase(),450,527);
+    ctx.fillStyle='#f1e7d0';let size=36, lines=[]; do {ctx.font=`${size}px Georgia, serif`;lines=wrapLines(ctx,rune.prediction,730);if(lines.length*size*1.25<=238)break;size-=1;}while(size>=26);const lineHeight=size*1.25;const start=690-(lines.length-1)*lineHeight/2;lines.forEach((line,i)=>ctx.fillText(line,450,start+i*lineHeight));
+    ctx.strokeStyle='#bba57466';ctx.beginPath();ctx.moveTo(100,825);ctx.lineTo(800,825);ctx.stroke();
+    ctx.fillStyle='#d8bf8c';ctx.font='600 20px sans-serif';ctx.fillText('САУНДТРЕК ТВОЕГО ГОДА',450,868);
+    ctx.fillStyle='#f1e7d0';ctx.font='34px Georgia, serif';const songs=wrapLines(ctx,`«${rune.song}»`,730);songs.forEach((line,i)=>ctx.fillText(line,450,924+40*i));
+    ctx.font='25px sans-serif';ctx.fillStyle='#b8c5c0';const artists=wrapLines(ctx,rune.artist,730);artists.forEach((line,i)=>ctx.fillText(line,450,978+(songs.length-1)*40+i*30));ctx.font='20px sans-serif';ctx.fillStyle='#d8bf8c';ctx.fillText('НА ВСЯКИЙ СЛУЧАЙ · 2027',450,1120);
+    canvas.toBlob((blob)=>{if(!blob){$('feedback').textContent='Не удалось сохранить картинку.';return;}const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=`rune-2027-${rune.id}.png`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);$('feedback').textContent='Картинка подготовлена к сохранению.';},'image/png');
+  }
+  $('shuffle').addEventListener('click',reset); $('again').addEventListener('click',()=>{reset();deckElement.querySelector('button').focus();});
+  $('reopen').addEventListener('click',showResult); $('close').addEventListener('click',()=>dialog.close());
+  $('share').addEventListener('click',shareResult); $('save').addEventListener('click',saveCard);
+  dialog.addEventListener('click',(event)=>{if(event.target===dialog){const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close();}});
+  reset();
+})();
+
+</script>
+<script src="./pwa.js" defer></script>
+</body>
+</html>
