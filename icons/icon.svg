@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs><radialGradient id="night" cx=".5" cy=".25" r=".85"><stop stop-color="#35514f"/><stop offset="1" stop-color="#101e21"/></radialGradient></defs>
+  <rect width="512" height="512" fill="url(#night)"/>
+  <g fill="none" stroke="#d8bf8c">
+    <circle cx="256" cy="256" r="155" opacity=".65" stroke-width="2"/>
+    <circle cx="256" cy="256" r="142" stroke-dasharray="2 8" stroke-width="2"/>
+    <path d="M256 104L408 256 256 408 104 256Z" stroke-width="2" opacity=".42"/>
+    <path d="M256 154L358 256 256 358 154 256Z" stroke-width="2" opacity=".65"/>
+    <path d="M256 168V344M168 256H344M194 194L318 318M194 318L318 194" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="256" cy="256" r="12" fill="#d8bf8c" stroke="none"/>
+  </g>
+  <g fill="#d8bf8c" opacity=".8"><circle cx="91" cy="112" r="2"/><circle cx="420" cy="112" r="2.5"/><circle cx="92" cy="407" r="2.5"/><circle cx="419" cy="404" r="2"/></g>
+</svg>
